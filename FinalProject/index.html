@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dime Clone | Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <div id="cookie-notice" class="cookie-banner" style="display: none">
+      <p>This site uses cookies to improve your experience.</p>
+      <button id="accept-cookies">Accept</button>
+    </div>
+
+    <header id="main-header">
+      <nav>
+        <div class="logo">DIME.</div>
+        <div class="burger" id="burger-menu">
+          <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img
+            src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1500&q=80"
+            alt=""
+          />
+        </div>
+        <div class="swiper-slide">
+          <img
+            src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1500&q=80"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+
+    <section class="shop">
+      <div class="filter-bar">
+        <button class="filter-btn" data-type="all">All</button>
+        <button class="filter-btn" data-type="lipstick">Lipstick</button>
+        <button class="filter-btn" data-type="eyeliner">Eyeliner</button>
+      </div>
+      <div id="product-grid" class="grid"></div>
+    </section>
+
+    <section id="faq" class="accordion-container">
+      <h2>FAQ</h2>
+      <div class="accordion-item">
+        <div class="accordion-header">Shipping Info</div>
+        <div class="accordion-body">
+          <p>We ship worldwide within 5-7 business days.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-section">
+      <form id="login-form">
+        <input type="email" id="email" placeholder="Email" required />
+        <div class="pass-wrapper">
+          <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            required
+          />
+          <button type="button" id="toggle-pass">Show</button>
+        </div>
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <button id="scroll-top">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
